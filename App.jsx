@@ -39,7 +39,7 @@ function App() {
         <img src="https://images.unsplash.com/photo-1602631985686-1bb0e6a8696e" />
         <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f" />
         <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d" />
-        <img src="https://images.unsplash.com/photo-1599785209707-28d7d94e4a95" />
+
       </div>
 
       {/* Form */}
