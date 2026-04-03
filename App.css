@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  color: white;
+  background: url("https://images.unsplash.com/photo-1521335629791-ce4aec67dd53") no-repeat center/cover;
+  min-height: 100vh;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.gallery img {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+input, textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+}
+
+button {
+  padding: 10px 20px;
+  background: pink;
+  border: none;
+}
